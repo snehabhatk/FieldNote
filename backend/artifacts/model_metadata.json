@@ -1,0 +1,36 @@
+{
+  "features": [
+    "state_name",
+    "district_name",
+    "season",
+    "crop_category",
+    "crop_name",
+    "year_start",
+    "area"
+  ],
+  "categorical_features": [
+    "state_name",
+    "district_name",
+    "season",
+    "crop_category",
+    "crop_name"
+  ],
+  "numeric_features": [
+    "year_start",
+    "area"
+  ],
+  "target": "yield",
+  "selected_model": "Extra trees",
+  "train_years": [
+    2013,
+    2022
+  ],
+  "validation_year": 2023,
+  "test_year": 2024,
+  "test_metrics": {
+    "MAE": 950.6669562904998,
+    "RMSE": 6320.117535109149,
+    "R2": 0.7993117091117058
+  },
+  "production_used_as_feature": false
+}
